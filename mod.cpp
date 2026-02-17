@@ -1,0 +1,11 @@
+name = "ZombieHorde";
+author = "Codex";
+version = "1.0";
+overview = "Dynamic zombie horde events during configured in-game hours.";
+action = "";
+picture = "";
+logo = "";
+logoSmall = "";
+logoOver = "";
+tooltip = "ZombieHorde";
+tooltipOwned = "ZombieHorde";
